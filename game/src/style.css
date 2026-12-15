@@ -1,0 +1,7 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #17101f; }
+#game {
+  position: fixed; inset: 0; width: 100%; height: 100%; display: block;
+  object-fit: contain; touch-action: none; cursor: crosshair;
+  background: radial-gradient(120% 120% at 50% 0%, #2b1d3d 0%, #17101f 70%);
+}
+#status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
